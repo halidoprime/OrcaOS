@@ -1,6 +1,6 @@
 # OrcaOS
 
-**OrcaOS** is a fedora-based GNU/Linux distribution designed to make Linux installation, configuration, and maintenance straightforward for beginners.
+**OrcaOS** is a Fedora-based GNU/Linux distribution designed to make Linux installation, configuration, and maintenance straightforward for beginners.
 
 the goal is to provide an accessible Linux experience without sacrificing customization or control.
 
@@ -8,7 +8,7 @@ the goal is to provide an accessible Linux experience without sacrificing custom
 
 - **simple installation:** a guided, beginner-friendly installation process.
 - **easy maintenance:** simplified system updates, package management, and troubleshooting.
-- **centralized configuration:** a graphical control panel for configuring tools such as hyprland, waybar, and other desktop components.
+- **centralized configuration:** a graphical control panel for configuring tools such as Hyprland, Waybar, and other desktop components.
 - **backup & recovery:** straightforward system backups and restoration.
 - **customization:** desktop personalization without manually editing configuration files.
 
